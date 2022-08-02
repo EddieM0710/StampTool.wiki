@@ -1,5 +1,5 @@
-Welcome to the AlbumGenerator wiki!
-# Introduction
-# User Guide
-# Developer Info
+# Welcome to the AlbumGenerator wiki!
+## Introduction
+## User Guide
+## Developer Info
 
