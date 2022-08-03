@@ -9,24 +9,25 @@ I’m a retired embedded real-time programmer. C++ is my native language.
 ### Visual Studio Code
 
 Code editing. Redefined. Free. Built on open source. Runs everywhere. Find it [here](https://code.visualstudio.com/). This is a very nice IDE. It has a lot of third party extension packages so that all editing, building, running, debugging and source control(GitHub) are included. It does have a steep learning curve
+#### Extensions used:
 <ul>
 <li>Better C++ Syntax - Jeff Hykin -The bleeding edge of the C++ syntax
-C/C++ - Microsoft - C/C++ IntelliSense, debugging, and code browsing
-C/C++ Extension Pack - Microsoft - Popular extensions for C++ development in Visual Studio Co
-C/C++ Themes - Microsoft - UI Themes for C/C++ extension.
-CMake - twxs - CMake langage support for Visual Studio Code
-CMake Tools - Microsoft - Extended CMake support in Visual Studio Code
-Doxygen Documentation Generator - Christoph Schlosser - Let me generate Doxygen documentation from your source co
-Git History Diff - Hui Zhou - View git history. View diff of committed files. 
-Hex Editor - Microsoft - Allows viewing and editing files in a hex editor
-markdownlint - David Anson - Markdown linting and style checking for Visual Studio Code
-
+<li>C/C++ Extension Pack - Microsoft - Popular extensions for C++ development in Visual Studio Co
+<li>C/C++ - Microsoft - C/C++ IntelliSense, debugging, and code browsing
+<li>C/C++ Themes - Microsoft - UI Themes for C/C++ extension.
+<li>CMake - twxs - CMake langage support for Visual Studio Code
+<li>CMake Tools - Microsoft - Extended CMake support in Visual Studio Code
+<li>Doxygen Documentation Generator - Christoph Schlosser - Let me generate Doxygen documentation from your source co
+<li>Git History Diff - Hui Zhou - View git history. View diff of committed files. 
+<li>Hex Editor - Microsoft - Allows viewing and editing files in a hex editor
+<li>markdownlint - David Anson - Markdown linting and style checking for Visual Studio Code
+</ul>
 
 ### CMake
 CMake is an open-source, cross-platform family of tools designed to build, test and package software. Find it [here](https://cmake.org/).
 
 ### WxWidgets - Cross Platform GUI Library
-Find it [here](https://wxwidgets.org/).  wxWidgets is a C++ library that lets developers create applications for Windows, macOS, Linux and other platforms with a single code base. It is one of the original cross-platform libraries. AlbumGenerator uses version 3.2. You might get by with 3.1.5 but loading a building the new libs is well documented.
+Find it [here](https://wxwidgets.org/).  wxWidgets is a C++ library that lets developers create applications for Windows, macOS, Linux and other platforms with a single code base. It is one of the original cross-platform libraries. AlbumGenerator uses version 3.2. You might get by with 3.1.5 but how to download and build the new libs is well documented.
 
 
 ### DialogBlocks 
