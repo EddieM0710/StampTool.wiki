@@ -8,9 +8,12 @@
 
 ### WxWidgets - Cross Platform GUI Library
 
+wxWidgets is a C++ library that lets developers create applications for Windows, macOS, Linux and other platforms with a single code base. It is one of the original cross-platform libraries.
 
-<li>VSCode,</li>
-<li>Dialog Blocks <http://www.dialogblocks.com/></li>
+### Visual Studio Code
+
+
+### Dialog Blocks <http://www.dialogblocks.com/>
 </ul>
 
 [Home](Home)
