@@ -2,9 +2,13 @@
 
 ## Development Environment
 <p> The tools used for development are all available as free or free-to-us tools. 
+
 ### C++
-    
-<li>WxWidgets 3.2,</li>
+    I’m a retired embedded real-time programmer. C++ is my native language.
+
+### WxWidgets 
+
+
 <li>VSCode,</li>
 <li>Dialog Blocks <http://www.dialogblocks.com/></li>
 </ul>
