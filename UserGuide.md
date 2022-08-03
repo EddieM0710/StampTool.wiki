@@ -1,3 +1,3 @@
 # User Guide
 
-[Home](Home.md)
+[Home](Home)
