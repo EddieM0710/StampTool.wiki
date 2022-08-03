@@ -1,7 +1,7 @@
 # AlbumGenerator Wiki!
 
-## [Introduction](Introduction.md)
+## [Introduction](Introduction)
 
-## [User Guide](UserGuide.md)
+## [User Guide](UserGuide)
 
-## [Developer Info](DeveloperInfo.md)
+## [Developer Info](DeveloperInfo)
