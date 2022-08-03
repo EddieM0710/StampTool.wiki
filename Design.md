@@ -1,9 +1,10 @@
-Gui - Contains all the code for the interface
-Catalog - Contains the code for managing the catalog including the inventory and status
-Design - contains the code for the logical entities of the stamp album layout.
-ODT - contains the code for writing the .odt file.
-Utilities - CSV and XML read and write and miscellaneous utilities
-AlbumBase
+<ul>
+<li>Gui - Contains all the code for the interface
+<li>Catalog - Contains the code for managing the catalog including the inventory and status
+<li>Design - contains the code for the logical entities of the stamp album layout.
+<li>ODT - contains the code for writing the .odt file.
+<li>Utilities - CSV and XML read and write and miscellaneous utilities
+<li>AlbumBase
 Album
 Attribute
 CMakeLists.txt
