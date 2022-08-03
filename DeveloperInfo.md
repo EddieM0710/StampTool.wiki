@@ -13,7 +13,10 @@ wxWidgets is a C++ library that lets developers create applications for Windows,
 ### Visual Studio Code
 
 
-### Dialog Blocks <http://www.dialogblocks.com/>
-</ul>
+### DialogBlocks 
+
+Fast, easy dialog editing and code generation. Find it [here.](http://www.dialogblocks.com) 
+ The original GUIs were generated from DialogBlocks. It is not required. It generates barebones gui code. In completing the implementation the code could not be rolled back into DialogBlocks and I found it easier and cleaner to delete the embedded tags once I had a raw gui. It is very useful for generating a new dialog.
+
 
 [Home](Home)
