@@ -4,19 +4,20 @@
 <p> The tools used for development are all available as free or free-to-us tools. 
 
 ### C++
-    I’m a retired embedded real-time programmer. C++ is my native language.
-
-### WxWidgets - Cross Platform GUI Library
-
-wxWidgets is a C++ library that lets developers create applications for Windows, macOS, Linux and other platforms with a single code base. It is one of the original cross-platform libraries.
+I’m a retired embedded real-time programmer. C++ is my native language.
 
 ### Visual Studio Code
+
+Code editing. Redefined. Free. Built on open source. Runs everywhere. Find it [here](https://code.visualstudio.com/).
+
+### WxWidgets - Cross Platform GUI Library
+Find it [here](https://wxwidgets.org/).  wxWidgets is a C++ library that lets developers create applications for Windows, macOS, Linux and other platforms with a single code base. It is one of the original cross-platform libraries.
 
 
 ### DialogBlocks 
 
-Fast, easy dialog editing and code generation. Find it [here.](http://www.dialogblocks.com) 
- The original GUIs were generated from DialogBlocks. It is not required. It generates barebones gui code. In completing the implementation the code could not be rolled back into DialogBlocks and I found it easier and cleaner to delete the embedded tags once I had a raw gui. It is very useful for generating a new dialog.
+Fast, easy dialog editing and code generation. Find it [here](http://www.dialogblocks.com). 
+The original GUIs were generated from DialogBlocks. It is not required. It generates barebones gui code. In completing the implementation the code could not be rolled back into DialogBlocks and I found it easier and cleaner to delete the embedded tags once I had a raw gui. It is very useful for generating a new dialog.
 
 
 [Home](Home)
