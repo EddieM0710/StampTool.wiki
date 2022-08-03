@@ -6,7 +6,7 @@
 ### C++
     I’m a retired embedded real-time programmer. C++ is my native language.
 
-### WxWidgets 
+### WxWidgets - Cross Platform GUI Library
 
 
 <li>VSCode,</li>
