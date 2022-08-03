@@ -1,4 +1,4 @@
 # Developer Info
 
 
-[Home](Home.md)
+[Home](https://github.com/EddieM0710/AlbumGenerator/wiki.Home)
