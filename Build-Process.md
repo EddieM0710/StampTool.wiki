@@ -12,19 +12,19 @@ This is a command line procedure to build the StampTool. the assumption is that 
 on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip". 
 <li>Create a working directory for the code and extract or clone the code there. E.g., %USERHOME%/Documents/StampTool. You will also need to download third party code (wxPdfDoc and wxWidgets) from GitHub so your structure might look like this:
 <pre>
-<p>Documents<br>
-+---StampTool<br>
-&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
-&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
-+---wxPDFDocument<br>
-&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
-&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br>
-+---wxWidgets<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include<br>
+<p>Documents
++---StampTool
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build
++---wxPDFDocument
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib
++---wxWidgets
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br></pre>
 </ul>
 <li>Download the wxWidgets code from [here](https://www.wxwidgets.org/downloads). 
