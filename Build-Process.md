@@ -1,6 +1,6 @@
 This is a command line procedure to build the StampTool. the assumption is that the installation environment is not set up for software development. If you have installed compilers, linkers, etc. then you will need to make necessary changes.
 <ul>
-<li>Download and install CMake for your operating system [here](https:://cmake.org/).
+<li>Download and install CMake for your operating system [here](https://cmake.org).
 
 <li> install Msys2 from 
 [here](https://www.msys2.org/). Follow the installation instructions on the site. <ul>
