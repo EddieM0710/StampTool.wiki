@@ -28,5 +28,6 @@ on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br></pre>
 
-* Download the wxWidgets code from [https://www.wxwidgets.org/downloads](https://www.wxwidgets.org/downloads). 
-    * There are a couple of options here. You can download the source code and build it following the procedure below or download the pre-built binaries for your machine if available.
+* Download the wxWidgets code from [https://www.wxwidgets.org/downloads](https://www.wxwidgets.org/downloads). There are a couple of options here. 
+    * You can download the source code and build it following the procedure below.
+    * Or download the pre-built binaries for your machine if available.
