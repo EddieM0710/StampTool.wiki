@@ -14,8 +14,8 @@ on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip
 </ul>
 
 >Documents
-><p>&nbsp;&nbsp;&nbsp;&nbsp;StampTool
-><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src
+>&nbsp;&nbsp;&nbsp;&nbsp;StampTool
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src
 ><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;build
 ><p>&nbsp;&nbsp;&nbsp;&nbsp;wxPDFDocument
 ><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src
