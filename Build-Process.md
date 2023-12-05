@@ -11,8 +11,7 @@ This is a command line procedure to build the StampTool. the assumption is that 
 <ul><li>There are several ways to download the code including installing Git and cloning the repository. The simplest is to download a zip file.
 on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip". 
 <li>Create a working directory for the code and extract or clone the code there. E.g., %USERHOME%/Documents/StampTool. You will also need to download third party code (wxPdfDoc and wxWidgets) from GitHub so your structure might look like this:
->
-<br>Documents<br>
+><p>Documents<br>
 >&nbsp;&nbsp;&nbsp;&nbsp;StampTool<br>
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src<br>
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;build<br>
