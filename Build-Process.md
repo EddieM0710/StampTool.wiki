@@ -13,18 +13,18 @@ on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip
 <li>Create a working directory for the code and extract or clone the code there. E.g., %USERHOME%/Documents/StampTool. You will also need to download third party code (wxPdfDoc and wxWidgets) from GitHub so your structure might look like this:
 <p>Documents<br>
 +---StampTool<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
 +---wxPDFDocument<br>
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;build
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;include
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lib
-><br>&nbsp;&nbsp;&nbsp;&nbsp;wxWidgets
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;src
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;build
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;include
-><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lib
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br>
++---wxWidgets<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---src<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---build<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br>
 </ul>
 <li>Download the wxWidgets code from [here](https://www.wxwidgets.org/downloads). 
 <ul><li>There are a couple of options here. You can download the source code and build it following the procedure below or download the pre-built binaries for your machine if available.
