@@ -1,17 +1,18 @@
-This is a command line procedure to build the StampTool. the assumption is that the installation environment is not set up for software development. If you have installed compilers, linkers, etc. then you will need to make necessary changes.
+This will describe my development environment. Theoretically, any C++ toolchain for your platform (Linux, Windows, Mac) should work. What I describe here is for Windows. If you have other installed compilers, linkers, etc. then you will need to make necessary changes.
 [here](https://cmake.org)
 
-* Download and install CMake for your operating system from [https://cmake.org](https://cmake.org).
+* Development Environment 
+** Recent release of wxWidgets downloaded from [https://wxWidgets.org](https://wxWidgets.org).
 
-* install Msys2 from 
-[https://www.msys2.org/](https://www.msys2.org/). Follow the installation instructions on the site. 
-    * Note that the Msys2 installation will automatically start a command terminal to install additional build tools for ucrt64. Use the pacman command as provided. (If you are a developer and you know what you are doing then pick what you want.)
-    * add the Msys64 bin path (e.g., C:\msys64\usr\bin), and the UCRT bin path (e.g., C:\msys64\ucrt64\bin) path to Path environment. 
+** Recent release of wxPDFDocument downloaded from [https://github.com/utelle/wxpdfdoc](https://github.com/utelle/wxpdfdoc).
 
-* Download the StampTool code from [[here](https://github.com/EddieM0710/StampTool)](https://github.com/EddieM0710/StampTool). 
-    * There are several ways to download the code including installing Git and cloning the repository. The simplest is to download a zip file.
-on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip". 
-    * Create a working directory for the code and extract or clone the code there. E.g., %USERHOME%/Documents/StampTool. You will also need to download third party code (wxPdfDoc and wxWidgets) from GitHub so your structure might look like this:
+** Recent version of StampTool from [https://github.com/EddieM0710/StampTool](https://github.com/EddieM0710/StampTool)
+
+** Toolchain. I use MinGW64 UCRT GCC from [https://winlibs.com/](https://winlibs.com/). (I tried hard to use msys2 UCRT64 from [https://www.msys2.org/](https://www.msys2.org/) but could never get it to work cleanly.)
+
+** IDE - an Integrated Development Environment. I use Visual Studio Code (vsCode) from [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+
+** Optional - Consider loading the code into a nice directory structure so everthing is easy to find.
 <pre>
 <p>Documents
 +---StampTool
@@ -28,6 +29,6 @@ on the "<> Code" tab click the "<> Code button, select "HTTPS" and "Download zip
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---include
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+---lib<br></pre>
 
-* Download the wxWidgets code from [https://www.wxwidgets.org/downloads](https://www.wxwidgets.org/downloads). There are a couple of options here. 
-    * You can download the source code and build it following the procedure below.
-    * Or download the pre-built binaries for your machine if available.
+* Build process
+
+** I used CMake for building everthing. It comes preloaded in the WinLibs toolchain.
