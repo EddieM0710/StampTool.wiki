@@ -8,8 +8,8 @@ The input data can be freely obtained on the web. The output is a PDF document (
 
 The app can import its catalog data from a comma seperated variable (.csv) file. It will read Colnect export files. As a minimum it needs a csv file with the id, stamp name, height and width. or you can manually enter everything. Project data is saved in XML for readability. The output is a PDF document.
 
-## [Introduction](Introduction)
+## [Introduction](Introduction.md)
+## [Quick Start](Quick-Start.md)
+## [User Guide](UserGuide.md)
 
-## [User Guide](UserGuide)
-
-## [Developer Info](DeveloperInfo)
+## [Developer Info](Developer-Info.md)

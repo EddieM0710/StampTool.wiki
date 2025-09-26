@@ -16,6 +16,7 @@ SaveAs - Save the project to another name.
 * Preferences - Set preferences for the project.
 * Exit - Terminate the application.
 
+
 ![Main window](images/CatalogMenu.png)
 * New - Create a new Catalog for this project.
 * Open - Open an existing Catalog into this project.
@@ -24,12 +25,17 @@ SaveAs - Save the project to another name.
 * Merge Catalogs - Not currently working.
 * Remove Catalog - Removes the catalog from this project. It does not delete it.
 
+
 ![Main window](images/AlbumMenu.png)
+
 * New - Creates a new album for this project.
 * Open - Opens an existing album.
 * Save - Saves the current album.
 *Generate Album PDF - Generates the PDF file for the current album.
 * Remove Album - removes the album from the project. It does not delete it.
+
 ![Main window](images/AlbumMenu.png)
+
 About - I'm working on it.
+
 [Home](Home)
