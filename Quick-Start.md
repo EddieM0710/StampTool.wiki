@@ -16,7 +16,7 @@ projects
 |     +---data
 </pre>
 
-* Create a project 
+* Create a project
 From the menu select Project->New. Give it a name when prompted. I decided on Luxembourg for no particular reason so I used "LU.spt". In the table of contents window the "TOC-UndefinedName.spt"should be replaced by TOC-LU.spt".
 
 * Create a catalog

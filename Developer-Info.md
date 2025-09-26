@@ -41,4 +41,4 @@ Fast, easy dialog editing and code generation. Find it at [http://www.dialogbloc
 The original GUIs were generated from DialogBlocks. It is not required. It generates barebones gui code. In completing the implementation the code could not be rolled back into DialogBlocks and I found it easier and cleaner to delete the embedded tags once I had a raw gui. It is very useful for generating a new dialog.
 
 
-[Home](Home.md)
+[Home](Home)
