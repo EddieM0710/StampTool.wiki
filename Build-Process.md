@@ -14,6 +14,7 @@ Development Environment
 * IDE - an Integrated Development Environment. I use Visual Studio Code (vsCode) from [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
 * Optional - Consider loading the code into a nice directory structure so everthing is easy to find.
+
 <pre>
 <p>Documents
 +---StampTool
