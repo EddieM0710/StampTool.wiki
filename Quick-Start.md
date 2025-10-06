@@ -25,3 +25,5 @@ Click ok to close the dialog. And just to be safe click Projects->Save.
 
 * Create a catalog
 Now click Catalog->New.
+
+![alt](url)
